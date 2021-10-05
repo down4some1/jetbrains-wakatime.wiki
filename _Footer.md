@@ -1,0 +1,1 @@
+https://github.com/down4some1/jetbrains-wakatime.wiki.git
